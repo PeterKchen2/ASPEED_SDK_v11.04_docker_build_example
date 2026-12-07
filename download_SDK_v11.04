@@ -1,0 +1,5 @@
+#!/bin/bash
+
+set -e
+
+git clone https://github.com/AspeedTech-BMC/openbmc.git -b v11.04 ./SDK_v11.04

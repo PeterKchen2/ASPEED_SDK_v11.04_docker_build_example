@@ -1,0 +1,28 @@
+[user]
+	email=peter.cy.chen@aewin.com
+
+[safe]
+	directory=*
+
+[core]
+	editor=code --wait
+
+[http]
+	sslverify=false
+
+[spx-version]
+	default-mirror-server=git.ami.com.tw
+	updatecheck=False
+	version=v3.0
+
+[spx-bash]
+	path=/home/peter_cy_chen/.spx-bashrc
+
+[spx]
+	installer=offline
+	error-reporting=false
+	pyversion=2
+
+[credential]
+	helper=store
+
